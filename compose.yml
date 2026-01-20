@@ -1,0 +1,11 @@
+services:
+  ssh:
+    build: .
+    container_name: ssh-server
+    environment:
+      SSH_USER: root
+      SSH_PASS: root
+      SSH_PORT: 22
+    ports:
+      - "22:22"
+    restart: unless-stopped
