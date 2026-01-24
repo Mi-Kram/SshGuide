@@ -19,7 +19,6 @@ RUN sed -i 's/#\?PermitRootLogin .*/PermitRootLogin yes/' /etc/ssh/sshd_config &
     sed -i 's/#\?UsePAM .*/UsePAM yes/' /etc/ssh/sshd_config && \
     sed -i 's@session\s\+required\s\+pam_loginuid.so@session optional pam_loginuid.so@g' /etc/pam.d/sshd
 
-# ENV по умолчанию
 ENV SSH_USER=root \
     SSH_PASS=root \
     SSH_PORT=22

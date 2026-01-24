@@ -3,8 +3,8 @@ services:
     build: .
     container_name: ssh-server
     environment:
-      SSH_USER: root
-      SSH_PASS: root
+      SSH_USER: admin
+      SSH_PASS: admin
       SSH_PORT: 22
     ports:
       - "22:22"

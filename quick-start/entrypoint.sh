@@ -7,14 +7,14 @@ SSH_PORT="${SSH_PORT:-22}"
 
 mkdir -p /var/run/sshd
 
-# Настроим порт, который слушает sshd
+# Setup port
 if grep -qE '^#?Port ' /etc/ssh/sshd_config; then
   sed -i "s/^#\?Port .*/Port ${SSH_PORT}/" /etc/ssh/sshd_config
 else
   echo "Port ${SSH_PORT}" >> /etc/ssh/sshd_config
 fi
 
-# Создать/обновить пользователя и пароль
+# Setup user
 if [ "${SSH_USER}" = "root" ]; then
   echo "root:${SSH_PASS}" | chpasswd
 else

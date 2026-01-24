@@ -1,0 +1,13 @@
+services:
+  sshd:
+    build:
+      context: .
+    container_name: sshd
+    env_file:
+      - ./sshkey/public.env
+    environment:
+      SSH_USER: "admin"
+      SSH_PORT: 22
+    ports:
+      - "22:22"
+    restart: unless-stopped
