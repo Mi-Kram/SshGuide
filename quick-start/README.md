@@ -6,9 +6,9 @@
 1. Open compose.yml and set ssh user credentials
    ```
    environment:
-     SSH_USER: root # Default value
-     SSH_PASS: root # Default value
-     SSH_PORT: 22   # Default value
+     SSH_USER: admin # Default value
+     SSH_PASS: admin # Default value
+     SSH_PORT: 22    # Default value
    ```
 
 2. Run ssh server
@@ -23,6 +23,6 @@
    ```
    Example with default credentials on same host:
    ```
-   > ssh root@127.0.0.1
-   > root
+   > ssh admin@127.0.0.1
+   > admin
    ```
